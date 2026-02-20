@@ -14,7 +14,7 @@ apt install php-mysqli php-pdo-mysql
 systemctl restart apache2
 apt install mariadb-server
 sudo mariadb
-ALTER USER 'root'@'localhost' IDENTIFIED WITH mysql_native_password BY 'root';
+ALTER USER 'root'@'localhost' IDENTIFIED BY 'root';
 FLUSH PRIVILEGES;
 ```
 
@@ -28,8 +28,7 @@ FLUSH PRIVILEGES;
 
 2. Run the following command to initialize the database and tables:
    ```bash
-   ssh root@your_server_ip
-   php backend/init_db.php
+   php nit_db.php
    ```
    *Note: Ensure the credentials in your `.env` file are correct before running this.*
 
