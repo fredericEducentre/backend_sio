@@ -28,7 +28,7 @@ FLUSH PRIVILEGES;
 
 2. Run the following command to initialize the database and tables:
    ```bash
-   php nit_db.php
+   php init_db.php
    ```
    *Note: Ensure the credentials in your `.env` file are correct before running this.*
 
